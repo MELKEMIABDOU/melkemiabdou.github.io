@@ -197,6 +197,8 @@ h1 em { color: var(--cyan); font-family: Georgia, "Times New Roman", serif; font
 .project-card h3 { margin: auto 0 16px; font-size: clamp(1.8rem, 3vw, 3rem); letter-spacing: -.05em; line-height: 1.04; }
 .project-card > p:not(.project-tech) { margin: 0 0 24px; color: var(--muted); }
 .project-tech { margin-top: auto; padding-top: 22px; border-top: 1px solid var(--line); color: var(--dim); line-height: 1.6; }
+.project-link { width: max-content; margin-top: 16px; color: var(--cyan); font-size: 14px; font-weight: 680; }
+.project-link:hover { opacity: .75; }
 .metric-row { display: grid; grid-template-columns: repeat(3, 1fr); margin: 22px 0 32px; border-block: 1px solid var(--line); }
 .metric-row > div { display: grid; gap: 4px; padding: 20px 14px 20px 0; }
 .metric-row > div + div { padding-left: 14px; border-left: 1px solid var(--line); }
